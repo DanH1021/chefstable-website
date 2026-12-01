@@ -10,10 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Lato:wght@400;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-/* Thanksgiving card in the hero (links to the shop). To use a photo instead of
+/* Holiday kit card in the hero (links to the shop). To use a photo instead of
    the illustration, replace the <svg> inside .tk-card-art with
    <img src="your-photo.jpg" alt=""> */
-.tk-card { position: relative; justify-self: end; width: 100%; max-width: 440px; display: flex; flex-direction: column; border-radius: 10px; overflow: hidden; text-decoration: none; color: #fff; background: linear-gradient(135deg, #3d1600 0%, #7B2D00 45%, #A84000 100%); box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transition: transform .2s, box-shadow .2s; }
+.tk-card { position: relative; justify-self: end; width: 100%; max-width: 440px; display: flex; flex-direction: column; border-radius: 10px; overflow: hidden; text-decoration: none; color: #fff; background: linear-gradient(135deg, #3d1600 0%, #7B2D00 45%, #155c32 100%); box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transition: transform .2s, box-shadow .2s; }
+.tk-card.xmas { background: linear-gradient(135deg, #0b2e20 0%, #14532d 55%, #7f1d1d 100%); }
 .tk-card:hover, .tk-card:focus-visible { transform: translateY(-3px); box-shadow: 0 18px 48px rgba(0, 0, 0, .45); color: #fff; }
 .tk-card:focus-visible { outline: var(--focus-ring); outline-offset: 4px; }
 .tk-card-art { position: relative; height: 170px; background: radial-gradient(circle at 50% 50%, rgba(240,208,112,.18) 0%, rgba(0,0,0,0) 65%); }
@@ -79,7 +80,7 @@ A Great Plains Hospitality Company<span class="sr-only"> (opens in new tab)</spa
 <a href="menu.html" class="btn btn-secondary btn-large" style="color:white;border-color:white;">View Our Menu</a>
 </div>
 </div>
-<a class="tk-card" id="tk-promo" href="shop.html?item=thanksgiving-2026">
+<a class="tk-card xmas" id="tk-promo" href="shop.html?item=christmas-2026">
 <div class="tk-card-art" aria-hidden="true">
 <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" focusable="false">
           <defs>
@@ -89,7 +90,7 @@ A Great Plains Hospitality Company<span class="sr-only"> (opens in new tab)</spa
             </radialGradient>
           </defs>
           <!-- table runner -->
-          <rect x="-10" y="232" width="420" height="120" fill="#2b0f00" opacity=".35"/>
+          <rect x="-10" y="232" width="420" height="120" fill="#06170f" opacity=".4"/>
           <!-- fork and knife -->
           <g fill="#F0D070" opacity=".9">
             <rect x="78" y="118" width="6" height="110" rx="3"/>
@@ -102,26 +103,31 @@ A Great Plains Hospitality Company<span class="sr-only"> (opens in new tab)</spa
           <circle cx="200" cy="160" r="92" fill="url(#tk-plate2)"/>
           <circle cx="200" cy="160" r="70" fill="none" stroke="#D9C49A" stroke-width="2"/>
           <!-- leaves on the plate rim -->
-          <g transform="translate(140,96) rotate(-35)"><use href="#tk-leaf2" fill="#C8600A"/><path d="M0,-30 L0,30" stroke="#7B2D00" stroke-width="2"/></g>
-          <g transform="translate(163,84) rotate(5) scale(.8)"><use href="#tk-leaf2" fill="#E3A52B"/><path d="M0,-30 L0,30" stroke="#8a5a00" stroke-width="2"/></g>
-          <g transform="translate(124,122) rotate(-70) scale(.75)"><use href="#tk-leaf2" fill="#A84000"/><path d="M0,-30 L0,30" stroke="#5a1f00" stroke-width="2"/></g>
-          <g transform="translate(266,226) rotate(150) scale(.85)"><use href="#tk-leaf2" fill="#C8600A"/><path d="M0,-30 L0,30" stroke="#7B2D00" stroke-width="2"/></g>
-          <g transform="translate(245,238) rotate(200) scale(.65)"><use href="#tk-leaf2" fill="#E3A52B"/><path d="M0,-30 L0,30" stroke="#8a5a00" stroke-width="2"/></g>
+          <g transform="translate(140,96) rotate(-35)"><use href="#tk-leaf2" fill="#1f7a3e"/><path d="M0,-30 L0,30" stroke="#0b3d1f" stroke-width="2"/></g>
+          <g transform="translate(163,84) rotate(5) scale(.8)"><use href="#tk-leaf2" fill="#2e9150"/><path d="M0,-30 L0,30" stroke="#145a2c" stroke-width="2"/></g>
+          <g transform="translate(124,122) rotate(-70) scale(.75)"><use href="#tk-leaf2" fill="#155c32"/><path d="M0,-30 L0,30" stroke="#0b3d1f" stroke-width="2"/></g>
+          <g transform="translate(266,226) rotate(150) scale(.85)"><use href="#tk-leaf2" fill="#1f7a3e"/><path d="M0,-30 L0,30" stroke="#0b3d1f" stroke-width="2"/></g>
+          <g transform="translate(245,238) rotate(200) scale(.65)"><use href="#tk-leaf2" fill="#2e9150"/><path d="M0,-30 L0,30" stroke="#145a2c" stroke-width="2"/></g>
           <!-- plate text -->
-          <text x="200" y="152" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="700" font-size="30" fill="#7B2D00">Dinner</text>
-          <text x="200" y="182" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="700" font-size="30" fill="#7B2D00">for 4&#8211;6</text>
+          <text x="200" y="152" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="700" font-size="30" fill="#7f1d1d">Dinner</text>
+          <text x="200" y="182" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="700" font-size="30" fill="#7f1d1d">for 4&#8211;6</text>
           <!-- scattered leaves -->
-          <g transform="translate(345,58) rotate(25) scale(.7)" opacity=".85"><use href="#tk-leaf2" fill="#E3A52B"/></g>
-          <g transform="translate(40,60) rotate(-20) scale(.6)" opacity=".7"><use href="#tk-leaf2" fill="#C8600A"/></g>
-          <g transform="translate(372,262) rotate(70) scale(.6)" opacity=".7"><use href="#tk-leaf2" fill="#A84000"/></g>
-          <g transform="translate(30,262) rotate(-110) scale(.7)" opacity=".8"><use href="#tk-leaf2" fill="#E3A52B"/></g>
+          <g transform="translate(345,58) rotate(25) scale(.7)" opacity=".85"><use href="#tk-leaf2" fill="#2e9150"/></g>
+          <g transform="translate(40,60) rotate(-20) scale(.6)" opacity=".7"><use href="#tk-leaf2" fill="#1f7a3e"/></g>
+          <g transform="translate(372,262) rotate(70) scale(.6)" opacity=".7"><use href="#tk-leaf2" fill="#155c32"/></g>
+          <g transform="translate(30,262) rotate(-110) scale(.7)" opacity=".8"><use href="#tk-leaf2" fill="#2e9150"/></g>
+          <!-- holly berries -->
+          <g fill="#c1121f"><circle cx="152" cy="106" r="7"/><circle cx="163" cy="112" r="6"/><circle cx="150" cy="118" r="6"/>
+            <circle cx="255" cy="218" r="7"/><circle cx="246" cy="226" r="6"/><circle cx="258" cy="230" r="5.5"/>
+            <circle cx="352" cy="74" r="5"/><circle cx="46" cy="74" r="5"/><circle cx="364" cy="248" r="5"/><circle cx="40" cy="248" r="5"/></g>
+          <g fill="#fff" opacity=".55"><circle cx="110" cy="40" r="2.5"/><circle cx="300" cy="30" r="2"/><circle cx="250" cy="60" r="1.8"/><circle cx="60" cy="150" r="2"/><circle cx="350" cy="160" r="2.4"/><circle cx="20" cy="200" r="1.8"/><circle cx="385" cy="110" r="2"/></g>
         </svg>
 </div>
 <div class="tk-card-text">
 <span class="tk-card-eyebrow">Now taking orders &middot; limited quantity</span>
-<h2>Thanksgiving Meal Kit</h2>
-<p class="tk-card-desc">A complete, fully cooked Thanksgiving dinner for 4&ndash;6, ready to heat and serve.</p>
-<div class="tk-card-facts"><span>$90 per kit</span><span>Pickup Wed, Nov 25</span><span>Order by Nov 24</span></div>
+<h2>Christmas Meal Kit</h2>
+<p class="tk-card-desc">Honey glazed ham, cheesy hash browns, green beans, mac &amp; cheese and jumbo caramel rolls. Fully cooked, feeds 4&ndash;6.</p>
+<div class="tk-card-facts"><span>$85 per kit</span><span>Pickup Wed, Dec 23</span><span>Order by Dec 22</span></div>
 <span class="tk-card-cta">Order in our shop <span aria-hidden="true">&rarr;</span></span>
 <span class="tk-card-note">Add our house-made pickles while you&rsquo;re there.</span>
 </div>
@@ -275,9 +281,9 @@ A Great Plains Hospitality Company<span class="sr-only"> (opens in new tab)</spa
 
 <script src="main.js"></script>
 <script>
-// Hide the Thanksgiving banner once ordering closes (Nov 24, 11:59 PM Central).
+// Hide the Christmas kit card once ordering closes (Dec 22, 11:59 PM Central).
 (function () {
-  if (Date.now() > Date.parse('2026-11-24T23:59:59-06:00')) {
+  if (Date.now() > Date.parse('2026-12-22T23:59:59-06:00')) {
     var promo = document.getElementById('tk-promo');
     if (promo) promo.style.display = 'none';
   }
